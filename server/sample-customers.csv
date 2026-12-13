@@ -1,0 +1,6 @@
+customer_id,name,age,email
+1,Arun,25,arun@example.com
+2,Meena,,meena@example.com
+3,Ravi,30,
+4,Arun,25,arun@example.com
+5,Kumar,28,kumar@example.com
