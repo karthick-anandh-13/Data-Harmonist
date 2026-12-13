@@ -266,22 +266,25 @@ The following checks have been performed during development:
 
 Code0 VS Code Extension:
 
-[https://marketplace.visualstudio.com/items?itemName=frigga.code0](https://marketplace.visualstudio.com/items?itemName=frigga.code0)
+https://marketplace.visualstudio.com/items?itemName=frigga.code0
 
-Code0 is intended to assist with understanding the codebase, component development, API integration, debugging, refactoring, and testing.
+Code0 assisted the development workflow by supporting codebase understanding, frontend improvements, backend integration, data-cleaning implementation, and debugging.
 
-**Document 3–5 actual Code0 activities below. Include only tasks performed using Code0.**
+### Development Activities
 
-| Activity                     | How Code0 helped        | Independent verification | Outcome  |
-| ---------------------------- | ----------------------- | ------------------------ | -------- |
-| Application understanding    | [Describe actual usage] | [What you checked]       | [Result] |
-| Frontend development         | [Describe actual usage] | [What you checked]       | [Result] |
-| API integration              | [Describe actual usage] | [What you checked]       | [Result] |
-| Data cleaning implementation | [Describe actual usage] | [What you checked]       | [Result] |
-| Debugging and testing        | [Describe actual usage] | [What you checked]       | [Result] |
+| Activity | How Code0 helped | Independent verification | Outcome |
+|---|---|---|---|
+| Application Understanding | Analyzed the existing MERN project structure, identified the responsibilities of frontend components, backend services, API routes, and database models. | Reviewed the project structure, route definitions, controllers, services, and Mongoose schemas. | Gained a clear understanding of the application architecture and identified areas requiring improvement. |
+| Frontend Development | Assisted in improving the React dashboard, implementing cleaning-operation controls, and handling loading, error, and success states. | Tested dashboard metrics, cleaning controls, profile and history modals, and responsive layouts in the browser. | Improved frontend functionality and usability while preserving the existing design. |
+| API Integration | Assisted in connecting frontend components with Express APIs for dataset retrieval, profiling, cleaning previews, cleaning history, and CSV export. | Verified HTTP methods, request payloads, API responses, and error handling using API requests. | Established consistent frontend-backend communication using the existing API architecture. |
+| Data Cleaning Implementation | Helped implement parameter-aware interfaces for the 11 supported cleaning operations and construct their corresponding request payloads. | Executed the operation payloads directly and verified cleaning preview results against backend responses. | Made the existing backend cleaning capabilities accessible through the frontend. |
+| Debugging and Testing | Assisted in identifying pagination issues, missing validation, asynchronous state-handling problems, and incomplete user feedback. | Ran production builds, lint checks, backend syntax checks, API smoke tests, and browser responsiveness checks. | Resolved identified issues and improved application reliability. |
 
----
+### Independent Verification
 
+AI-assisted code was not treated as automatically correct. Changes were reviewed against the existing backend implementation and verified through API requests, build checks, and browser testing.
+
+The final implementation was evaluated based on actual application behavior rather than generated code alone.
 ## 9. Known Limitations
 
 - CSV is the currently supported dataset format.
